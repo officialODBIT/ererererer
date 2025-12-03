@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "pack_format": 41,
+    "min_format": 41,
+    "max_format": 41,
+    "description": "A custom dimension template datapack for 1.21.10"
+  }
+}
